@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "version": 21,
-    "updated": "2026-10-31",
-    "publishedAt": "2026-11-28T14:47:57.463Z",
-    "description": "Grupo Aguila - 2026 (v21): corte Oct/02 (26-Sep a 02-Oct, 5/7 dias en septiembre) reasignado a SEPTIEMBRE en Ventas, Operaciones y Administracion segun regla de cierre (mes con mas dias). Octubre queda con 4 cortes (Oct/09-Oct/30), ventas Oct = 12,987,508. Valores sin cambio. Version 21 para invalidar localStorage. | Anterior: Grupo Aguila - 2026 (v20): Ventas Oct/30 (24-30 Oct) integrado desde reporte semanal de canales; Gastos fijos OCTUBRE integrados desde Gastos_fijos_TA_Y_AP.xlsx Hoja1 (ENE-SEP verificados sin cambios). Ope y Admon ya tenian Oct/30. Por confirmar: Admon Oct/30 INGRESOS/EGRESOS/GASTOS_OPERACION en escala mensual; Gastos OCT PRESTAMOS 5,436,259 y MEJORAS LOCAL 962,500. Version 20 para invalidar localStorage. | Anterior: Grupo Aguila - 2026 (v19): Operaciones SEP (4,11,18,25) y OCT (2,9,16) reintegrados desde INDICADORES_DE_OPERACION Hoja3 (no se habian guardado). Oct/02 NIVEL_SERVICIO capturado \"$2,513.01\" -> 251301 (por confirmar). Version 19 para invalidar localStorage. correcciones de captura confirmadas por Sistemas: Ope DIAS_REPARACION Ago/28 2875->2.8; Admon CARTERA_VENCIDA Jun/26 1.9->1900000; Ope NIVEL_SERVICIO Ene/30 259->259000; Admon CARTERA_VENCIDA Ene/09 2.41->2410000; Ventas PLATAFORMA Mar/06 185->185000 (VENTAS TOTALES recalculado). Incluye seccion \"gastos\" (v16, ENE-SEP 2026) para el modulo Valuacion Mensual. Version 18 para invalidar localStorage."
+    "version": 22,
+    "updated": "2026-11-30",
+    "publishedAt": "2026-12-03T16:57:43.000Z",
+    "description": "Grupo Aguila - 2026 (v22): Gastos fijos NOVIEMBRE integrados desde Gastos_fijos_TA_Y_AP.xlsx Hoja1 (total 2,063,520.80; ENE-OCT verificados sin cambios). Ventas, Ope y Admon sin cambios. Pendiente: Ope COMPRA Nov/27. Version 22 para invalidar localStorage. | Anterior: Grupo Aguila - 2026 (v21): corte Oct/02 (26-Sep a 02-Oct, 5/7 dias en septiembre) reasignado a SEPTIEMBRE en Ventas, Operaciones y Administracion segun regla de cierre (mes con mas dias). Octubre queda con 4 cortes (Oct/09-Oct/30), ventas Oct = 12,987,508. Valores sin cambio. Version 21 para invalidar localStorage. | Anterior: Grupo Aguila - 2026 (v20): Ventas Oct/30 (24-30 Oct) integrado desde reporte semanal de canales; Gastos fijos OCTUBRE integrados desde Gastos_fijos_TA_Y_AP.xlsx Hoja1 (ENE-SEP verificados sin cambios). Ope y Admon ya tenian Oct/30. Por confirmar: Admon Oct/30 INGRESOS/EGRESOS/GASTOS_OPERACION en escala mensual; Gastos OCT PRESTAMOS 5,436,259 y MEJORAS LOCAL 962,500. Version 20 para invalidar localStorage. | Anterior: Grupo Aguila - 2026 (v19): Operaciones SEP (4,11,18,25) y OCT (2,9,16) reintegrados desde INDICADORES_DE_OPERACION Hoja3 (no se habian guardado). Oct/02 NIVEL_SERVICIO capturado \"$2,513.01\" -> 251301 (por confirmar). Version 19 para invalidar localStorage. correcciones de captura confirmadas por Sistemas: Ope DIAS_REPARACION Ago/28 2875->2.8; Admon CARTERA_VENCIDA Jun/26 1.9->1900000; Ope NIVEL_SERVICIO Ene/30 259->259000; Admon CARTERA_VENCIDA Ene/09 2.41->2410000; Ventas PLATAFORMA Mar/06 185->185000 (VENTAS TOTALES recalculado). Incluye seccion \"gastos\" (v16, ENE-SEP 2026) para el modulo Valuacion Mensual. Version 18 para invalidar localStorage."
   },
   "ventas": {
     "metas": {
@@ -1664,8 +1664,8 @@
   },
   "gastos": {
     "anio": 2026,
-    "fuente": "Gastos_fijos_TA_Y_AP.xlsx · Hoja1 (ENE-OCT 2026)",
-    "actualizado": "2026-10-30",
+    "fuente": "Gastos_fijos_TA_Y_AP.xlsx · Hoja1 (ENE-NOV 2026)",
+    "actualizado": "2026-12-03",
     "meses": [
       "ENERO",
       "FEBRERO",
@@ -1676,7 +1676,8 @@
       "JULIO",
       "AGOSTO",
       "SEPTIEMBRE",
-      "OCTUBRE"
+      "OCTUBRE",
+      "NOVIEMBRE"
     ],
     "conceptos": [
       {
@@ -1692,7 +1693,8 @@
           609760.28,
           587124.6,
           596708,
-          600935
+          600935,
+          670760
         ]
       },
       {
@@ -1708,7 +1710,8 @@
           439201,
           546554,
           404878,
-          456647
+          456647,
+          192419
         ]
       },
       {
@@ -1724,7 +1727,8 @@
           395843,
           336485,
           334555,
-          5436259
+          5436259,
+          110893
         ]
       },
       {
@@ -1740,7 +1744,8 @@
           392870,
           87503,
           356961,
-          82224
+          82224,
+          343753
         ]
       },
       {
@@ -1756,6 +1761,7 @@
           104815.46,
           98926,
           98927,
+          98929,
           98929
         ]
       },
@@ -1763,6 +1769,7 @@
         "concepto": "DIVIDENDOS",
         "categoria": "FINANCIERO Y CORPORATIVO",
         "valores": [
+          125000,
           125000,
           125000,
           125000,
@@ -1788,7 +1795,8 @@
           99187.4,
           89404,
           180471,
-          107995
+          107995,
+          108659
         ]
       },
       {
@@ -1804,7 +1812,8 @@
           115689.98,
           121225,
           103562,
-          330762
+          330762,
+          90598
         ]
       },
       {
@@ -1820,7 +1829,8 @@
           487350,
           116000,
           0,
-          962500
+          962500,
+          0
         ]
       },
       {
@@ -1836,13 +1846,15 @@
           58261.57,
           61159.06,
           78480,
-          62416
+          62416,
+          61944
         ]
       },
       {
         "concepto": "RENTA",
         "categoria": "INSTALACIONES Y SERVICIOS",
         "valores": [
+          60000,
           60000,
           60000,
           60000,
@@ -1868,6 +1880,7 @@
           0,
           38042,
           358419,
+          0,
           0
         ]
       },
@@ -1880,6 +1893,7 @@
           0,
           0,
           432600,
+          0,
           0,
           0,
           0,
@@ -1900,7 +1914,8 @@
           0,
           58585,
           0,
-          5863
+          5863,
+          5864
         ]
       },
       {
@@ -1916,7 +1931,8 @@
           32514,
           30823,
           29755,
-          28922
+          28922,
+          28931
         ]
       },
       {
@@ -1932,7 +1948,8 @@
           0,
           48598,
           105999,
-          72167
+          72167,
+          7940
         ]
       },
       {
@@ -1948,7 +1965,8 @@
           12705,
           33089,
           62969,
-          37638
+          37638,
+          15375
         ]
       },
       {
@@ -1964,7 +1982,8 @@
           52790,
           47792,
           40600,
-          15544
+          15544,
+          47792
         ]
       },
       {
@@ -1980,7 +1999,8 @@
           21597,
           32947,
           66545,
-          21415
+          21415,
+          0
         ]
       },
       {
@@ -1990,6 +2010,7 @@
           181077.91,
           0,
           8933,
+          0,
           0,
           0,
           0,
@@ -2012,7 +2033,8 @@
           15824,
           42934,
           0,
-          25375
+          25375,
+          19150
         ]
       },
       {
@@ -2028,7 +2050,8 @@
           6350,
           1838,
           15012,
-          41200
+          41200,
+          10994
         ]
       },
       {
@@ -2044,7 +2067,8 @@
           11520,
           11728,
           14801,
-          15123
+          15123,
+          14308
         ]
       },
       {
@@ -2060,7 +2084,8 @@
           53130,
           30740,
           5162,
-          0
+          0,
+          5800
         ]
       },
       {
@@ -2076,7 +2101,8 @@
           8700,
           0,
           18040,
-          0
+          0,
+          19000
         ]
       },
       {
@@ -2092,7 +2118,8 @@
           25779.99,
           7900,
           0,
-          24290
+          24290,
+          0
         ]
       },
       {
@@ -2108,7 +2135,8 @@
           0,
           10200,
           0,
-          0
+          0,
+          9440
         ]
       },
       {
@@ -2124,7 +2152,8 @@
           5588,
           6310,
           6340,
-          4660
+          4660,
+          10470
         ]
       },
       {
@@ -2140,7 +2169,8 @@
           0,
           10010,
           27536,
-          10010
+          10010,
+          0
         ]
       },
       {
@@ -2154,6 +2184,7 @@
           0,
           0,
           34000,
+          0,
           0,
           0,
           0
@@ -2172,7 +2203,8 @@
           500,
           2212,
           3020,
-          2740
+          2740,
+          1991
         ]
       },
       {
@@ -2188,7 +2220,8 @@
           3728.4,
           0,
           1304,
-          0
+          0,
+          1013
         ]
       },
       {
@@ -2204,7 +2237,8 @@
           0,
           5511.03,
           0,
-          4746
+          4746,
+          0
         ]
       },
       {
@@ -2220,6 +2254,7 @@
           0,
           1061,
           1062.28,
+          1060,
           1060
         ]
       },
@@ -2236,13 +2271,15 @@
           315,
           945,
           560,
-          525
+          525,
+          625
         ]
       },
       {
         "concepto": "ALARMA",
         "categoria": "INSTALACIONES Y SERVICIOS",
         "valores": [
+          812.8,
           812.8,
           812.8,
           812.8,
